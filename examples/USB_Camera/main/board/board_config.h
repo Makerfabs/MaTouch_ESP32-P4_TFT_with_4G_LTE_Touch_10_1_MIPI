@@ -1,0 +1,9 @@
+#pragma once
+
+#include "driver/gpio.h"
+
+#define BOARD_CAMERA_WIDTH 1280
+#define BOARD_CAMERA_HEIGHT 800
+#define BOARD_LCD_WIDTH 800
+#define BOARD_LCD_HEIGHT 1280
+#define BOARD_LCD_BACKLIGHT_GPIO GPIO_NUM_23
