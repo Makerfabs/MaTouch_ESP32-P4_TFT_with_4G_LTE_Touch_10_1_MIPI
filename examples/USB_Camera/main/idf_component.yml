@@ -1,4 +1,5 @@
 ## IDF Component Manager Manifest File
 dependencies:
   idf: ">=5.0"
+  espressif/esp_lcd_jd9365: "1.0.2"
   usb_host_uvc: "^2.2.0"

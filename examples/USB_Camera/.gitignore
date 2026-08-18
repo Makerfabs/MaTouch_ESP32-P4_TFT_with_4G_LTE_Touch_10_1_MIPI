@@ -19,6 +19,7 @@
 # Build artifacts and directories
 **/build/
 build/
+buildidf/
 *.o
 *.a
 *.out
