@@ -29,7 +29,7 @@
 
 ### ESP-IDF 要求
 
-- 此示例支持 ESP-IDF release/v5.4 及以上版本。默认情况下，在 ESP-IDF release/v5.4 上运行。
+- 此示例支持 ESP-IDF v5.5.3 及以上版本。默认情况下，在 ESP-IDF v5.5.3 上运行。
 - 请参照 [ESP-IDF 编程指南](https://docs.espressif.com/projects/esp-idf/zh_CN/latest/esp32/get-started/index.html) 设置开发环境。**强烈推荐** 通过 [编译第一个工程](https://docs.espressif.com/projects/esp-idf/zh_CN/latest/esp32/get-started/index.html#id8) 来熟悉 ESP-IDF，并确保环境设置正确。
 
 ### 获取 esp-dev-kits 仓库
@@ -94,7 +94,7 @@ idf.py -p PORT flash monitor
     load:0x4ff2abd0,len:0xf24
     load:0x4ff2cbd0,len:0x33ac
     entry 0x4ff2abda
-    I (27) boot: ESP-IDF v5.4-dev-3432-g906f36bdb9 2nd stage bootloader
+    I (27) boot: ESP-IDF v5.5.3 2nd stage bootloader
     I (28) boot: compile time Oct 17 2024 18:21:49
     I (29) boot: Multicore bootloader
     I (33) boot: chip revision: v0.1
@@ -149,7 +149,7 @@ idf.py -p PORT flash monitor
     I (1816) app_init: App version:      da1c00bd-dirty
     I (1822) app_init: Compile time:     Oct 17 2024 18:21:44
     I (1828) app_init: ELF file SHA256:  25e462383...
-    I (1833) app_init: ESP-IDF:          v5.4-dev-3432-g906f36bdb9
+    I (1833) app_init: ESP-IDF:          v5.5.3
     I (1840) efuse_init: Min chip rev:     v0.1
     I (1844) efuse_init: Max chip rev:     v0.99 
     I (1850) efuse_init: Chip rev:         v0.1

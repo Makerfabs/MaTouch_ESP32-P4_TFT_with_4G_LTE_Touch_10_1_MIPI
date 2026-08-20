@@ -31,7 +31,7 @@ This example, based on [ESP_Brookesia](https://github.com/espressif/esp-brookesi
 
 ### ESP-IDF Required
 
-- This example supports ESP-IDF release/v5.4 and later branches. By default, it runs on ESP-IDF release/v5.4.
+- This example supports ESP-IDF v5.5.3 and later releases. By default, it runs on ESP-IDF v5.5.3.
 - Please follow the [ESP-IDF Programming Guide](https://docs.espressif.com/projects/esp-idf/en/latest/esp32/get-started/index.html) to set up the development environment. **We highly recommend** you [Build Your First Project](https://docs.espressif.com/projects/esp-idf/en/latest/esp32/get-started/index.html#build-your-first-project) to get familiar with ESP-IDF and make sure the environment is set up correctly.
 
 ### Get the esp-dev-kits Repository
@@ -96,7 +96,7 @@ See the [ESP-IDF Getting Started Guide](https://docs.espressif.com/projects/esp-
     load:0x4ff2abd0,len:0xf24
     load:0x4ff2cbd0,len:0x33ac
     entry 0x4ff2abda
-    I (27) boot: ESP-IDF v5.4-dev-3432-g906f36bdb9 2nd stage bootloader
+    I (27) boot: ESP-IDF v5.5.3 2nd stage bootloader
     I (28) boot: compile time Oct 17 2024 18:21:49
     I (29) boot: Multicore bootloader
     I (33) boot: chip revision: v0.1
@@ -151,7 +151,7 @@ See the [ESP-IDF Getting Started Guide](https://docs.espressif.com/projects/esp-
     I (1816) app_init: App version:      da1c00bd-dirty
     I (1822) app_init: Compile time:     Oct 17 2024 18:21:44
     I (1828) app_init: ELF file SHA256:  25e462383...
-    I (1833) app_init: ESP-IDF:          v5.4-dev-3432-g906f36bdb9
+    I (1833) app_init: ESP-IDF:          v5.5.3
     I (1840) efuse_init: Min chip rev:     v0.1
     I (1844) efuse_init: Max chip rev:     v0.99 
     I (1850) efuse_init: Chip rev:         v0.1
