@@ -1,0 +1,11 @@
+__pycache__/
+.DS_Store
+firmware/build*/
+firmware/managed_components/
+firmware/sdkconfig.old
+firmware/build-check.log
+firmware/log/
+model/llama2.c/
+model/runw
+model/runq4
+q4_host

@@ -1,0 +1,13 @@
+cmake_minimum_required(VERSION 3.16)
+# This checkout supports only the Makerfabs MaTouch P4 10.1 inch board.
+set(IDF_TARGET "esp32p4" CACHE STRING "MaTouch target")
+if(NOT IDF_TARGET STREQUAL "esp32p4")
+    message(FATAL_ERROR "This project requires ESP32-P4.")
+endif()
+include($ENV{IDF_PATH}/tools/cmake/project.cmake)
+set(COMPONENTS main)
+set(PROJECT_VER "matouch-offline")
+project(pocket_tank)
+if(NOT (IDF_VERSION_MAJOR EQUAL 5 AND IDF_VERSION_MINOR EQUAL 5 AND IDF_VERSION_PATCH EQUAL 3))
+    message(FATAL_ERROR "Select ESP-IDF 5.5.3 for this board.")
+endif()

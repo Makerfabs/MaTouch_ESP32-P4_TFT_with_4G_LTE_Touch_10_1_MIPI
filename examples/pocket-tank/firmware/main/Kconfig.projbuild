@@ -1,0 +1,23 @@
+menu "MaTouch Pocket Tank (offline)"
+    config POCKET_TANK_MATOUCH_P4
+        bool
+        default y
+    config POCKET_TANK_P4
+        bool
+        default y
+    config POCKET_TANK_DISPLAY_JD9365
+        bool
+        default y
+    config POCKET_TANK_TOUCH_FT3168
+        bool
+        default y
+    config POCKET_TANK_AUDIO_ES8311
+        bool
+        default y
+    config POCKET_TANK_NO_RADIO
+        bool
+        default y
+    config POCKET_TANK_CONSOLE_UART
+        bool
+        default y
+endmenu

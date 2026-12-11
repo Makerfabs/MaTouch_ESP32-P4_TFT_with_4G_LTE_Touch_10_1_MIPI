@@ -1,0 +1,3 @@
+dependencies:
+  idf: "==5.5.3"
+  espressif/esp_lcd_jd9365: "^2.0.2"
