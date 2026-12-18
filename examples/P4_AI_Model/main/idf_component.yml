@@ -1,0 +1,8 @@
+dependencies:
+  idf: ">=5.5"
+  espressif/esp_lcd_jd9365: "^1.0.2"
+  usb_host_uvc: "^2.2.0"
+  espressif/esp-tflite-micro: "1.4.0"
+  espressif/esp-nn: "1.5.0"
+  espressif/esp-dl:
+    version: "3.3.16"
